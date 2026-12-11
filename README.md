@@ -1,145 +1,94 @@
 # 👋 Hi, I'm Ayoola
 
-### Backend Developer | PHP & Laravel 🇳🇬
+### Backend Developer | PHP & Laravel  
 
-I'm a backend developer focused on building practical, reliable web applications and APIs with **PHP and Laravel**.
+I build practical, reliable backend systems with **PHP and Laravel**: REST APIs, authentication, payment and wallet systems, third-party API integrations, webhooks and background jobs.
 
-I enjoy turning ideas into working backend systems — from authentication and database relationships to REST APIs, payments, webhooks, and background jobs.
+I've built personal projects and worked on a live client platform, from development through deployment.
 
----
-
-## 🚀 About Me
-
-- 💻 Backend Developer focused on **PHP & Laravel**
-- 🌱 Currently improving my skills in **Advanced Laravel & Backend Architecture**
-- 🔧 Building real-world backend projects to strengthen my development skills
-- 🗄️ Working with **PostgreSQL & MySQL**
-- 🔐 Interested in authentication, authorization, APIs, payments, and secure backend systems
-- 💳 Working with payment integrations such as **Paystack**
-- 📚 Always learning and improving through practical projects
-- 🎯 Looking for **Backend Developer Internship / Junior Backend Developer opportunities**
+🎯 Open to **Junior Backend Developer** and **Backend Developer** roles.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend
-- PHP
-- Laravel
-- REST APIs
-- Authentication & Authorization
-- Webhooks
-- Queues & Jobs
-- API Integration
+**Backend:** PHP · Laravel · REST APIs · Authentication & Authorization · Webhooks · Queues & Scheduled Jobs · Payment Integration
 
-### Databases
-- PostgreSQL
-- MySQL
+**Databases:** PostgreSQL · MySQL
 
-### Tools
-- Git & GitHub
-- Postman
-- Composer
-- DBeaver
+**Tools:** Git & GitHub · Postman · Composer · DBeaver · Paystack
 
 ---
 
-## 📌 Featured Projects
+## 💼 Featured Projects
+
+### 🔐 Adeyemi Logins Hub (live client project)
+**A virtual-number platform for OTP verification, built with Laravel for Nigerian users.**
+
+🌐 [Live site](https://adeyemiloginshub.com) · Repository private (client project)
+
+**Role:** [REPLACE: e.g. Backend developer in a team of 2. Built the Paystack wallet funding, webhook handling and number purchase flow.]
+
+**Key Features:**
+- Naira wallet funded with Paystack, verified by callback and signed webhook (no double crediting)
+- Two number suppliers behind one interface: TextVerified for US numbers, SMSPool for other countries
+- Automatic OTP retrieval, cancel-for-refund, and automatic refunds when no code arrives
+- Pricing engine: supplier USD cost, exchange rate and per-country/platform margins
+- Admin reports: profit, sales, customer balances, supplier balances and success rate per supplier
+- Email verification, password reset, reCAPTCHA and rate limiting
+- Scheduled jobs for order syncing and refunds
+
+**Technologies:** Laravel · PHP · PostgreSQL · Paystack API · TextVerified API · SMSPool API
+
+---
 
 ### 🎟️ Event Hub
+**An event management and booking system with payments and QR tickets.**
 
-A Laravel-based event management and booking system.
+- Event management and bookings with status tracking
+- Paystack payments with verification and webhook handling
+- QR code ticket generation
+- Background jobs and REST APIs
 
-**Features include:**
-
-- User authentication
-- Event management
-- Event bookings
-- Booking status management
-- Payment integration
-- Paystack payment processing
-- Payment verification
-- Webhooks
-- Database relationships
-- REST APIs
-- Background jobs
-
-🔗 [View Repository](https://github.com/ayoolatech19)
-
----
-
-### 💰 FinTech System
-
-A backend-focused financial application built with Laravel.
-
-**Features include:**
-
-- User authentication
-- Wallet management
-- Deposits
-- Transfers
-- Withdrawals
-- Transaction history
-- Admin functionality
-- Database relationships
-
-🔗 [View Repository](https://github.com/ayoolatech19)
+🔗 [View Repository](https://github.com/ayoolatech19/REPLACE-EVENT-HUB-REPO)
 
 ---
 
 ### 🏥 Hospital Management System
-
-A Laravel-based hospital management application.
-
-**Features include:**
+**Manages hospital operations: doctors, patients, appointments and prescriptions.**
 
 - Admin dashboard
-- Doctor management
-- Patient management
-- Appointments
-- Prescriptions
-- Authentication
 - Role-based access control
-- Database relationships
+- Appointment and prescription management
+- Relational database design
 
 🔗 [View Repository](https://github.com/ayoolatech19/Hospital-Management)
 
 ---
 
-### 💬 Chat Application
+### 👥 User Management System
+**User administration with API token authentication.**
 
-A Laravel chat application built to practice real-world backend concepts.
+- Authentication and profile management
+- Admin functionality and middleware
+- REST API with token authentication
 
-**Features include:**
-
-- User authentication
-- Friend requests
-- Friend management
-- Messaging
-- User relationships
-- Database-driven conversations
-
-🔗 [View Repository](https://github.com/ayoolatech19)
+🔗 [View Repository](https://github.com/ayoolatech19/REPLACE-USER-MANAGEMENT-REPO)
 
 ---
 
-## 📚 What I'm Currently Learning
+## 📚 Currently Learning
 
-I'm currently taking my Laravel skills beyond basic CRUD and focusing on:
+- Clean architecture and SOLID principles in Laravel
+- Query optimization (N+1 problems) and caching with Redis
+- Automated testing
+- API security
+- Deployment and server management
 
-```text
-REST APIs
-      ↓
-Authentication
-      ↓
-Payments
-      ↓
-Webhooks
-      ↓
-Queues & Jobs
-      ↓
-Caching
-      ↓
-Redis
-      ↓
-Advanced Laravel Architecture
+---
+
+## 🤝 Let's Connect
+
+- **LinkedIn:** [Ayo Ola](https://www.linkedin.com/in/ayo-ola-500656248/)
+- **Email:** REPLACE-WITH-EMAIL
+- **GitHub:** [@ayoolatech19](https://github.com/ayoolatech19)
